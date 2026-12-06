@@ -1,0 +1,2 @@
+# scpcheck
+Program TEST / INFO
